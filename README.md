@@ -38,7 +38,7 @@ widgets/
 android/
 assets/
 ## Setup
-## 1: clone and install
+1: clone and install
 
 ```bash
 git clone https://github.com/<your-username>/olx-lite.git
