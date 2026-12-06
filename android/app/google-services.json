@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "376481977037",
+    "project_id": "olx-lite-36bd0",
+    "storage_bucket": "olx-lite-36bd0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:376481977037:android:24b925e7b329b4da960f84",
+        "android_client_info": {
+          "package_name": "com.example.olx_lite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "376481977037-7dbah1jls60i8rq1gaq2ct1488lr7n1e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.olx_lite",
+            "certificate_hash": "656a45b186ae627f8b97611120561f678bcf9017"
+          }
+        },
+        {
+          "client_id": "376481977037-stuqsqfb4q3jk60undqhnbrk3blj3thi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAssT_zwG2Ji48I2cZ1PQR4j6JCNJ-YTcY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "376481977037-stuqsqfb4q3jk60undqhnbrk3blj3thi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
